@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+MobileNetSSD_deploy.prototxt
+MobileNetSSD_deploy.caffemodel
+
+detection_output.jpg
